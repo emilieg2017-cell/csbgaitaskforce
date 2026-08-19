@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --color-paper: #f8f6f1;
+  --color-panel: #ffffff;
+  --color-ink: #1c2430;
+  --color-ink-soft: #4a5567;
+  --color-navy: #1f3a5f;
+  --color-navy-deep: #142743;
+  --color-gold: #b8862b;
+  --color-gold-soft: #e8d6ae;
+  --color-line: #dcd6c9;
+  --color-amber-bg: #fdf3df;
+  --color-amber-border: #d6a13a;
+  --color-amber-text: #7a5107;
+  --color-ok-bg: #eef4ec;
+  --color-ok-border: #7fa876;
+  --color-ok-text: #33532b;
+  --color-error-bg: #fbeceb;
+  --color-error-border: #c96a5f;
+  --color-error-text: #7c2b21;
+}
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-panel: var(--color-panel);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-navy: var(--color-navy);
+  --color-navy-deep: var(--color-navy-deep);
+  --color-gold: var(--color-gold);
+  --color-gold-soft: var(--color-gold-soft);
+  --color-line: var(--color-line);
+  --color-amber-bg: var(--color-amber-bg);
+  --color-amber-border: var(--color-amber-border);
+  --color-amber-text: var(--color-amber-text);
+  --color-ok-bg: var(--color-ok-bg);
+  --color-ok-border: var(--color-ok-border);
+  --color-ok-text: var(--color-ok-text);
+  --color-error-bg: var(--color-error-bg);
+  --color-error-border: var(--color-error-border);
+  --color-error-text: var(--color-error-text);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+}
+
+body {
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-heading), Georgia, serif;
+}
+
+::selection {
+  background: var(--color-gold-soft);
+}
